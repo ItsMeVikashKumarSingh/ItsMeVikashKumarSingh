@@ -144,7 +144,7 @@
   <!-- BOTTOM FOOTER STRIP -->
   <rect x="112" y="341" width="976" height="0.8" fill="url(#hf-foil)" opacity="0.7"/>
   <g font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3">
-    <text x="112" y="362" fill="#94a3b8">UPDATED 2026-11 · PRODUCTION READY · OPEN SOURCE</text>
+    <text x="112" y="362" fill="#94a3b8">UPDATED 2026-12 · PRODUCTION READY · OPEN SOURCE</text>
     <text x="1088" y="362" text-anchor="end" fill="#fcd34d">★★★★★  SOFTWARE ENGINEER</text>
   </g>
 
