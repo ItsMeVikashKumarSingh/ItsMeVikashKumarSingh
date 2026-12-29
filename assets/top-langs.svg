@@ -34,7 +34,7 @@
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
     </circle>
     <text x="20" y="10" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#f1f5f9" letter-spacing="1">MOST USED LANGUAGES &amp; STACK</text>
-    <text x="445" y="10" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="2">67 REPOS</text>
+    <text x="445" y="10" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="2">69 REPOS</text>
   </g>
 
   <line x1="25" y1="48" x2="470" y2="48" stroke="#1f2540" stroke-width="0.7"/>
@@ -92,5 +92,5 @@
   </g>
 
   <!-- Footer note -->
-  <text x="25" y="180" font-family="'JetBrains Mono', monospace" font-size="9" fill="#475569" letter-spacing="1">DISTRIBUTION COMPUTED ACROSS 67 PUBLIC REPOSITORIES</text>
+  <text x="25" y="180" font-family="'JetBrains Mono', monospace" font-size="9" fill="#475569" letter-spacing="1">DISTRIBUTION COMPUTED ACROSS 69 PUBLIC REPOSITORIES</text>
 </svg>
