@@ -102,7 +102,7 @@
   </g>
   <g transform="translate(1012,84)" font-family="'JetBrains Mono', monospace" text-anchor="end">
     <text x="0" y="0" font-size="11" fill="#fbbf24" letter-spacing="3">TOTAL CONTRIBUTIONS</text>
-    <text x="0" y="32" font-size="34" font-weight="700" fill="#fef3c7">2,700<tspan font-size="20" fill="#fcd34d">+</tspan></text>
+    <text x="0" y="32" font-size="34" font-weight="700" fill="#fef3c7">2,706<tspan font-size="20" fill="#fcd34d">+</tspan></text>
   </g>
 
   <!-- DIVIDER -->
@@ -144,7 +144,7 @@
   <!-- BOTTOM FOOTER STRIP -->
   <rect x="112" y="341" width="976" height="0.8" fill="url(#hf-foil)" opacity="0.7"/>
   <g font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3">
-    <text x="112" y="362" fill="#94a3b8">UPDATED 2026-12 · PRODUCTION READY · OPEN SOURCE</text>
+    <text x="112" y="362" fill="#94a3b8">UPDATED 2027-01 · PRODUCTION READY · OPEN SOURCE</text>
     <text x="1088" y="362" text-anchor="end" fill="#fcd34d">★★★★★  SOFTWARE ENGINEER</text>
   </g>
 
